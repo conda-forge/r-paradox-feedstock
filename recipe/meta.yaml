@@ -3,7 +3,7 @@
 
 package:
   name: r-paradox
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 72de5a87d45cfe663677faea74ec801dea3750047514006e3c3abd963ba21488
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
